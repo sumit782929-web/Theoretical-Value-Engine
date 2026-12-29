@@ -1,0 +1,9 @@
+data/
+clean/
+fo/
+output/
+*.csv
+*.parquet
+*.xlsx
+*.zip
+__pycache__/
